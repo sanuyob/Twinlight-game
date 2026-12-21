@@ -8,14 +8,19 @@ https://sanuyob.github.io/Twinlight-game/
 
 The game is designed for landscape (16:9) play. On mobile, rotate the device to landscape and allow the WebAssembly game to finish loading.
 
-## Latest combat and parkour release
+## Latest release — Celestial weapon combat
 
-This release adds a four-beat melee combo with an aerial strike and finisher, new impact/swing audio and hit effects, additional Rootbound Guardian phase choreography, and new vault, climb, wall-run, wall-jump and slide animations/actions. Mobile HUD includes STRIKE and FLOW. Existing Solar, Lunar and Storm forms and the previous joystick/character-facing fixes are retained.
+- The Aether Crescent magical polearm is mounted to the hero's right hand, with animated celestial details.
+- A four-hit weapon chain adds two slashes, a rising strike and a finishing strike, with buffered combo inputs.
+- Airborne attacks and an aerial finisher extend the choreography into jumps.
+- Solar fire, Lunar energy and Storm lightning change the weapon's elemental appearance and attack effects.
+- Boss clashes now trigger a cinematic impact, stagger response, hit reaction and arena effects.
+- Mobile controls provide separate WEAPON and PUNCH actions, alongside movement and FLOW.
 
-Note: the combat added in this release is bare-handed. It does not add a separate held weapon model.
+The combat effects and choreography are fictional fantasy game mechanics.
 
 ## Deployment
 
 GitHub Pages publishes the export files at the root of the `main` branch. This repository contains only the exported browser client; the Godot source remains private.
 
-Source commit deployed: e6d9a3485b54c2b85a493fb2c095cb7abd5faa39.
+Source commit deployed: f59e0e56321d18e36e62d08ced09b4abce6f6210.
